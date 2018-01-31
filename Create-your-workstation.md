@@ -30,6 +30,6 @@ Click "Create" to initiate the workstation setup procedure.
 
 ![image](https://user-images.githubusercontent.com/1918344/35152336-b6debc6a-fd2a-11e7-90a4-3907fe3d4aca.png)
 
-**Note:** It may take _more than an hour_ for the procedure to finish. Leave the browser page open, so that you can tell when the setup is completed.
+**NOTE:** It may take **more than an hour** for the procedure to finish. Leave the browser page open, so that you can tell when the setup is completed.
 
 
