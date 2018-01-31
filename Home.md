@@ -1,4 +1,4 @@
-Welcome to the UDJ course wiki!
+Welcome to the inseadanalytics Wiki
 
 # Get Started
 
