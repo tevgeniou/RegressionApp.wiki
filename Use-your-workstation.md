@@ -20,7 +20,7 @@ Enter your INSEAD credentials at the login form. Please _omit_ the domain (_@ins
 
 ![image](https://user-images.githubusercontent.com/1918344/35602710-7115b604-0642-11e8-8584-55c120aabc4e.png)
 
-Select the "Regression" note to open it. You have to select which interpreters to bind to your note the first time you open it.
+Select the "Regression" note to open it. You have to select which interpreters to bind to your note the first time you open it. Please **select all of them**. 
 
 ![image](https://user-images.githubusercontent.com/1918344/35602855-1c3841b4-0643-11e8-8b88-5c054a1f586a.png)
 
