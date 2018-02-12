@@ -26,7 +26,7 @@ Select the "Regression" note to open it. You have to select which interpreters t
 
 # Clone the "Regression" note
 
-We'll only be using the `spark` set of interpreters in this course, but it's OK to select all of them before pressing "Save". Be aware that you won't be able to use any interpreter directly on the shared "Regression" note, though -- it's read-only and you have to create a working copy of it first.
+We'll only be using the `spark` set of interpreters in this course, but **please select all of them before pressing "Save"**. Be aware that you won't be able to use any interpreter directly on the shared "Regression" note, though -- it's read-only and you have to create a working copy of it first.
 
 Locate the "Clone this note" button in the toolbar at the top of the page.
 
