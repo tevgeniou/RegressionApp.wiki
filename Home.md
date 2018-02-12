@@ -5,5 +5,5 @@ Welcome to the inseadanalytics Wiki
 [Create](Create-your-workstation), [start and stop](Start-and-stop-your-workstation) and [use](Use-your-workstation) your workstation.
 
 # Get Help
-
-[Learn about your working environment](https://zeppelin.apache.org/docs/0.7.3/quickstart/explorezeppelinui.html) or [create an issue](../issues) about your specific problem (do check that another user hasn't encountered it already).
+If you have any problem, please [create an issue here](../issues) about it (but **do check all other issues in case another user has encountered your problem already**).
+You can also [learn more about your working environment](https://zeppelin.apache.org/docs/0.7.3/quickstart/explorezeppelinui.html). 
